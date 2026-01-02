@@ -38,4 +38,4 @@ for b in beams:
         manifold[-1][b] = "|"
 
 # pprint(manifold)
-print(f"Total splits: {total_splits}")
+print(f"Part 1: {total_splits}")
